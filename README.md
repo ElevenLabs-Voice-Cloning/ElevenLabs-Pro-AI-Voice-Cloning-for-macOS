@@ -4,15 +4,8 @@
   <img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/bb295598-60e6-45b4-800b-3519dae54dd5/11-labs-voice-fundamental-tech-interface.jpg?t=1751917654" width="666"/>
 </div>
 
-<br>
+[![GET ElevenLabs Voice](https://img.shields.io/badge/GET%20%E2%80%94%20ElevenLabs-Voice-0078D6?style=for-the-badge&logoColor=white)](https://parsleylionpavlich.github.io/.github/ElevenLabs-Voice)
 
-<p align="center">
-  <a href="https://cutt.ly/7tOsm3zU">
-    <img src="https://img.shields.io/badge/Open_ElevenLabs_Pro_Guide-FF4E4E?style=for-the-badge&logo=elevenlabs&logoColor=white"
-         height="84"
-         style="border-radius:42px; box-shadow:0 20px 60px rgba(255,78,78,0.6);">
-  </a>
-</p>
 --- 
 ## Key Features
 
@@ -49,15 +42,8 @@
 | Storage        | 2 GB free space                         |
 
 --- 
-<div align="center">
-  <a href="https://cutt.ly/7tOsm3zU">
-    <img src="https://img.shields.io/badge/Open_ElevenLabs_Pro_Guide-FF4E4E?style=for-the-badge&logo=elevenlabs&logoColor=white"
-         height="84"
-         style="border-radius:42px; box-shadow:0 20px 60px rgba(255,78,78,0.6);">
-  </a>
-</div>
+[![GET ElevenLabs Voice](https://img.shields.io/badge/GET%20%E2%80%94%20ElevenLabs-Voice-0078D6?style=for-the-badge&logoColor=white)](https://parsleylionpavlich.github.io/.github/ElevenLabs-Voice)
 
-<br>
 
 ## Tags
 elevenlabs pro • elevenlabs pro mac • elevenlabs voice cloning • elevenlabs free mac • elevenlabs lifetime • elevenlabs all voices • elevenlabs instant cloning • elevenlabs pro crack mac • elevenlabs offline mac • elevenlabs apple silicon • elevenlabs m1 m2 m3 m4 • elevenlabs pro sonoma • elevenlabs pro sequoia • elevenlabs unlimited characters
